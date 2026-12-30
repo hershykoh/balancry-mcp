@@ -1,0 +1,40 @@
+{
+  "name": "balancry-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency stdio-to-Streamable-HTTP MCP bridge for Balancry personal finance (16 tools, read-only default, instant synthetic demo sandbox).",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hershykoh/balancry-mcp.git"
+  },
+  "homepage": "https://balancry.com/mcp-personal-finance",
+  "bugs": {
+    "url": "https://github.com/hershykoh/balancry-mcp/issues"
+  },
+  "bin": {
+    "balancry-mcp": "./bin/balancry-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/balancry-mcp.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "personal-finance",
+    "budgeting",
+    "claude-desktop",
+    "cursor",
+    "balancry"
+  ]
+}

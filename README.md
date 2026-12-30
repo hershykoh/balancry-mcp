@@ -11,12 +11,12 @@ Zero-dependency stdio-to-Streamable-HTTP bridge for **[Balancry](https://balancr
 
 ## Glama MCP Server
 
-[![Balancry MCP server](https://glama.ai/mcp/connectors/com.balancry/balancry/badges/score.svg)](https://glama.ai/mcp/connectors/com.balancry/balancry)
+[![hershykoh/balancry-mcp MCP server](https://glama.ai/mcp/servers/hershykoh/balancry-mcp/badges/score.svg)](https://glama.ai/mcp/servers/hershykoh/balancry-mcp)
 
-Visit Balancry's verified listing on **[Glama](https://glama.ai/mcp/connectors/com.balancry/balancry)** where you can:
+- **Glama Connector (Verified & Healthy, 16 tools indexed):** [glama.ai/mcp/connectors/com.balancry/balancry](https://glama.ai/mcp/connectors/com.balancry/balancry)
+- **Glama Server Listing (`balancry-mcp`, pending review):** [glama.ai/mcp/servers/hershykoh/balancry-mcp](https://glama.ai/mcp/servers/hershykoh/balancry-mcp)
 
-- browse all 16 tools, schemas, and safety annotations, and check its quality score
-- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+Browse all 16 tools, schemas, and safety annotations, check quality score, and test online using [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ---
 

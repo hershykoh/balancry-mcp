@@ -79,6 +79,16 @@ Replace `BALANCRY_MCP_TOKEN` with your personal `bcr_live_...` token from Balanc
 claude mcp add --transport http balancry https://balancry.com/mcp
 ```
 
+### Gemini CLI Extension
+
+Install directly from GitHub via the official Gemini CLI Extensions workflow:
+
+```bash
+gemini extensions install https://github.com/hershykoh/balancry-mcp
+```
+
+Leave the optional `BALANCRY_MCP_TOKEN` setting blank to try the built-in read-only synthetic demo sandbox, or provide your `bcr_live_...` token from Balancry Settings. You can also connect directly over Streamable HTTP in `~/.gemini/settings.json` using `"httpUrl": "https://balancry.com/mcp"`.
+
 ---
 
 ## Environment Variables

@@ -1,0 +1,21 @@
+{
+  "name": "balancry-mcp",
+  "version": "1.0.0",
+  "description": "Calm household finance & budgeting MCP server (16 tools, read-only default, instant synthetic sandbox or your own Balancry household).",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "balancry": {
+      "command": "node",
+      "args": ["${extensionPath}/bin/balancry-mcp.js"],
+      "cwd": "${extensionPath}"
+    }
+  },
+  "settings": [
+    {
+      "name": "Balancry MCP Token",
+      "description": "Optional personal Bearer token (bcr_live_...) from Balancry Settings. Leave blank to use the built-in read-only synthetic demo sandbox.",
+      "envVar": "BALANCRY_MCP_TOKEN",
+      "sensitive": true
+    }
+  ]
+}

@@ -18,7 +18,9 @@
   "files": [
     "bin/",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "gemini-extension.json",
+    "GEMINI.md"
   ],
   "engines": {
     "node": ">=18"
@@ -35,6 +37,8 @@
     "budgeting",
     "claude-desktop",
     "cursor",
-    "balancry"
+    "balancry",
+    "gemini-cli",
+    "gemini-cli-extension"
   ]
 }

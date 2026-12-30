@@ -17,10 +17,12 @@
   },
   "files": [
     "bin/",
+    "assets/",
     "README.md",
     "LICENSE",
     "gemini-extension.json",
-    "GEMINI.md"
+    "GEMINI.md",
+    "llms-install.md"
   ],
   "engines": {
     "node": ">=18"
